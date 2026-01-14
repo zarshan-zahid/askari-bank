@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Askari Bank Account Opening Form</title>
+    <link rel="stylesheet" href="formstyel.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>Askari Bank</h1>
+        <h2>Account Opening Form</h2>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Father / Guardian Name</label>
+            <input type="text" placeholder="Enter father or guardian name" required>
+
+            <label>Date of Birth</label>
+            <input type="date" required>
+
+            <label>CNIC / B-Form Number</label>
+            <input type="text" placeholder="XXXXX-XXXXXXX-X" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="03XX-XXXXXXX" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="example@email.com">
+
+            <label>Account Type</label>
+            <select required>
+                <option value="">Select Account Type</option>
+                <option>Savings Account</option>
+                <option>Current Account</option>
+                <option>Student Account</option>
+            </select>
+
+            <label>Residential Address</label>
+            <textarea placeholder="Enter your address" required></textarea>
+
+            <button type="submit">Submit Application</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
